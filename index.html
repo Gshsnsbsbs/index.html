@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Kunji Mowl 🧿</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --love-pink: #ff85a1; 
+            --sky-blue: #a2d2ff; 
+            --bg-glow: #fff5f7;
+            --heart-red: #ff4d6d;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg-glow); color: #594d5b; font-family: 'Poppins', sans-serif; overflow: hidden; height: 100vh; }
+
+        .container { height: 100vh; width: 100vw; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; z-index: 10; background: radial-gradient(circle, #ffffff 0%, #ffeef2 100%); }
+        .screen { display: none; text-align: center; max-width: 800px; width: 100%; padding: 20px; overflow-y: auto; }
+        .active { display: flex; flex-direction: column; align-items: center; }
+
+        .glow { text-shadow: 0 0 10px var(--love-pink); color: var(--heart-red); font-family: 'Dancing Script', cursive; font-size: 3.5rem; }
+        .blue-glow { text-shadow: 0 0 10px var(--sky-blue); color: #0077b6; }
+
+        img.mem { width: 280px; border-radius: 25px; border: 5px solid white; box-shadow: 0 15px 35px rgba(255, 133, 161, 0.2); margin: 10px; transition: 0.4s ease; }
+        video.mem { width: 320px; border-radius: 25px; box-shadow: 0 15px 35px rgba(162, 210, 255, 0.3); margin: 15px; }
+
+        .floating { position: fixed; pointer-events: none; z-index: 100; font-size: 24px; animation: floatUp 6s linear infinite; }
+        @keyframes floatUp { from { transform: translateY(110vh) rotate(0); opacity: 0.9; } to { transform: translateY(-10vh) rotate(360deg); opacity: 0; } }
+
+        button { background: linear-gradient(45deg, var(--love-pink), var(--sky-blue)); color: white; border: none; padding: 15px 45px; border-radius: 50px; font-weight: bold; cursor: pointer; transition: 0.3s; margin: 10px; box-shadow: 0 8px 20px rgba(255, 133, 161, 0.3); font-size: 1.1rem; }
+        button:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 12px 25px rgba(255, 133, 161, 0.4); }
+
+        .script-text { font-family: 'Dancing Script', cursive; font-size: 2rem; color: var(--heart-red); line-height: 1.6; text-align: center; max-width: 650px; }
+        #no-btn { position: absolute; transition: 0.1s; z-index: 1000; background: #eee; border: 1px solid #ccc; }
+        .evil-eye { font-size: 45px; animation: pulse 2s infinite; display: inline-block; filter: drop-shadow(0 0 8px var(--sky-blue)); }
+    </style>
+</head>
+<body>
+
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/Jo6SshuiVL8?autoplay=1&loop=1&playlist=Jo6SshuiVL8" frameborder="0" allow="autoplay"></iframe>
+
+    <div class="container">
+        <div class="screen active animate__animated animate__fadeIn" id="page-start">
+            <h1 class="glow">Are you ready for my surprise?</h1>
+            <p style="margin-bottom: 20px; color: #888;">Take a deep breath, my love...</p>
+            <button onclick="next('intro')">Yes, I'm Ready ❤️</button>
+        </div>
+
+        <div class="screen animate__animated animate__fadeIn" id="intro">
+            <h1 class="glow" style="font-size: 2.5rem;">For My Kunji Mowl 🧿</h1>
+            <video src="V2.mp4" class="mem" autoplay muted loop style="width: 832px;"></video>
+            <img src="11.jpg" class="mem" style="width: 150px; border-radius: 50%;">
+            <button onclick="next('eyes-sanctuary')">Begin Our Journey ➜</button>
+        </div>
+
+        <div class="screen animate__animated animate__fadeIn" id="eyes-sanctuary">
+            <h2 class="blue-glow" style="font-family: 'Dancing Script'; font-size: 3rem;">Your Eyes, My Sanctuary</h2>
+            <img src="11.jpg" class="mem" style="width: 350px;">
+            <div class="script-text">
+                "In your eyes, I found a sanctuary. A poetic silence that speaks louder than words—reflecting a soul so beautiful, I feel blessed every time I look into them."
+            </div>
+            <button onclick="next('memories')">Our Moments ➜</button>
+        </div>
+
+        <div class="screen animate__animated animate__fadeIn" id="memories">
+            <h2 class="glow" style="font-size: 2.5rem;">Moments I Treasure</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;">
+                <img src="2.jpg" class="mem" style="width: 1280px;"><img src="3.jpg" class="mem" style="width: 960px;">
+                <img src="7.jpg" class="mem" style="width: 1280px;"><img src="8.jpg" class="mem" style="width: 720px;">
+                <img src="9.jpg" class="mem" style="width: 720px;">
+            </div>
+            <button onclick="next('angel-touch')">Touch My Heart ➜</button>
+        </div>
+
+        <div class="screen animate__animated animate__zoomIn" id="angel-touch">
+            <h2 class="blue-glow" style="font-family: 'Dancing Script'; font-size: 3rem;">Holding Your Hand</h2>
+            <img src="5.jpg" class="mem" style="width: 380px;">
+            <p class="script-text">"When our fingers locked, the distance from Sharjah to Kerala vanished. I promise to hold your hand through every lifetime."</p>
+            <button onclick="next('eye-galaxy')">Look Closer... ➜</button>
+        </div>
+
+        <div class="screen animate__animated animate__fadeIn" id="eye-galaxy">
+            <h2 class="blue-glow" style="font-family: 'Dancing Script'; font-size: 3rem;">Poetry in Your Gaze</h2>
+            <img src="10.jpg" class="mem" style="width: 350px;">
+            <p class="script-text">"Your eyes are two deep pools of starlight. They are the only map I need—a dream I never want to wake up from."</p>
+            <button onclick="next('quiz')">A Little Love Game 📝</button>
+        </div>
+
+        <div class="screen" id="quiz">
+            <h2 id="q-title" class="glow" style="font-size: 2rem;"></h2>
+            <p id="q-text" style="font-size: 1.4rem; margin: 25px; color: #6d5b61;"></p>
+            <div id="q-options"></div>
+        </div>
+
+        <div class="screen animate__animated animate__heartBeat" id="appreciation">
+            <h1 class="glow">Correct, My Love! ❤️</h1>
+            <div id="app-text" class="script-text" style="margin: 30px 0;"></div>
+            <div style="font-size: 50px;">🧿🦋🧿</div>
+            <button onclick="quizFlow()">Continue ➜</button>
+        </div>
+
+        <div class="screen" id="valentine">
+            <h1 class="glow" style="font-size: 3rem;">Will you be my Valentine, Kunji Mowl?</h1>
+            <div style="margin-top: 60px; position: relative; width: 100%; height: 200px;">
+                <button onclick="finalReveal()" style="padding: 20px 60px; font-size: 1.5rem;">YES! ✅</button>
+                <button id="no-btn" onmouseover="moveNo()" style="padding: 20px 60px; font-size: 1.5rem;">NO ❌</button>
+            </div>
+        </div>
+
+        <div class="screen animate__animated animate__fadeIn" id="finale">
+            <video id="V1" src="V1.mp4" class="mem" style="width: 350px;" controls></video>
+            <h1 class="glow" style="font-size: 3rem;">I Love You Always</h1>
+            <div class="script-text" style="text-align: left; padding: 30px; background: white; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); font-size: 1.6rem;">
+                "My Dearest Kunji, <br><br>
+                Distance is just a test to see how far love can travel. I promise to tell you every day that I love you more. 
+                Even if there are miles between Sharjah and Kerala, you are the beat of my heart. <br><br>
+                You are my blue-eyed angel. Forever and always yours."
+            </div>
+            <button onclick="location.reload()">Replay Our Journey 🧿</button>
+        </div>
+    </div>
+
+    <script>
+        const quizData = [
+            {q: "Where was our first meet?", a: "Kannur", msg: "Feb 24... the day our story truly began at the Fort. 🏰"},
+            {q: "Which platform holds our first 'Hello'?", a: "Snapchat", msg: "I thank God for that first snap every single day. 👻"},
+            {q: "Where is my heart currently residing?", a: "Kerala", msg: "My body is in Sharjah, but my heart is with you. 🌍"},
+            {q: "Do I love your eyes?", a: "More than anything", msg: "They are the only galaxy I want to get lost in. 🧿"},
+            {q: "Are we soulmates?", a: "Forever and always", msg: "One soul, two bodies, connected for life. 👩‍❤️‍👨"}
+        ];
+
+        let currentQ = 0;
+        function next(id) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            if(id === 'quiz') loadQuiz();
+        }
+        function loadQuiz() {
+            const q = quizData[currentQ];
+            document.getElementById('q-title').innerText = `Love Note ${currentQ + 1}`;
+            document.getElementById('q-text').innerText = q.q;
+            document.getElementById('q-options').innerHTML = `<button onclick="check(true)">${q.a}</button><button onclick="alert('I know you know! 😘')">Not This One!</button>`;
+        }
+        function check(isCorrect) {
+            if(isCorrect) {
+                document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+                document.getElementById('app-text').innerText = quizData[currentQ].msg;
+                document.getElementById('appreciation').classList.add('active');
+            }
+        }
+        function quizFlow() {
+            currentQ++;
+            if(currentQ < quizData.length) next('quiz');
+            else next('valentine');
+        }
+        function moveNo() {
+            const btn = document.getElementById('no-btn');
+            btn.style.left = Math.random() * (window.innerWidth - 150) + 'px';
+            btn.style.top = Math.random() * (window.innerHeight - 150) + 'px';
+        }
+        function finalReveal() { next('finale'); document.getElementById('v1').play(); }
+        setInterval(() => {
+            const el = document.createElement('div'); el.className = 'floating';
+            el.innerHTML = Math.random() > 0.5 ? '💗' : '🦋';
+            el.style.left = Math.random() * 100 + 'vw'; el.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            document.body.appendChild(el); setTimeout(() => el.remove(), 5000);
+        }, 400);
+    </script>
+</body>
+</html>
